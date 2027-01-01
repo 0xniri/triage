@@ -17,10 +17,10 @@ zararsız log gürültüsünü (ACPI, dbus...) gerçek hatalardan ayırır.
 
 ## Kurulum
 
-**Hazır binary** (Go gerekmez), [son sürümden](https://github.com/vam0laa/triage/releases/latest):
+**Hazır binary** (Go gerekmez), [son sürümden](https://github.com/0xniri/triage/releases/latest):
 
 ```bash
-curl -L https://github.com/vam0laa/triage/releases/latest/download/triage-linux-amd64.tar.gz | tar xz triage
+curl -L https://github.com/0xniri/triage/releases/latest/download/triage-linux-amd64.tar.gz | tar xz triage
 sudo install -m755 triage /usr/local/bin/
 ```
 
@@ -35,7 +35,7 @@ go install github.com/vam0laa/triage/cmd/triage@latest
 **Kaynaktan:**
 
 ```bash
-git clone https://github.com/vam0laa/triage
+git clone https://github.com/0xniri/triage
 cd triage
 make build && sudo install -m755 triage /usr/local/bin/
 ```

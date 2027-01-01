@@ -17,10 +17,10 @@ couple of seconds, and it separates harmless log noise (ACPI, dbus...) from real
 
 ## Install
 
-**Prebuilt binary** (no Go needed), from the [latest release](https://github.com/vam0laa/triage/releases/latest):
+**Prebuilt binary** (no Go needed), from the [latest release](https://github.com/0xniri/triage/releases/latest):
 
 ```bash
-curl -L https://github.com/vam0laa/triage/releases/latest/download/triage-linux-amd64.tar.gz | tar xz triage
+curl -L https://github.com/0xniri/triage/releases/latest/download/triage-linux-amd64.tar.gz | tar xz triage
 sudo install -m755 triage /usr/local/bin/
 ```
 
@@ -35,7 +35,7 @@ go install github.com/vam0laa/triage/cmd/triage@latest
 **From source:**
 
 ```bash
-git clone https://github.com/vam0laa/triage
+git clone https://github.com/0xniri/triage
 cd triage
 make build && sudo install -m755 triage /usr/local/bin/
 ```
