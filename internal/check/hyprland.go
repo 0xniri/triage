@@ -8,7 +8,7 @@ import (
 	"os/exec"
 	"strings"
 
-	"github.com/vam0laa/triage/internal/i18n"
+	"github.com/0xniri/triage/internal/i18n"
 )
 
 type hyprMonitor struct {

@@ -1,3 +1,3 @@
-module github.com/vam0laa/triage
+module github.com/0xniri/triage
 
 go 1.22

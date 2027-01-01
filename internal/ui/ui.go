@@ -11,8 +11,8 @@ import (
 	"unicode/utf8"
 	"unsafe"
 
-	"github.com/vam0laa/triage/internal/check"
-	"github.com/vam0laa/triage/internal/i18n"
+	"github.com/0xniri/triage/internal/check"
+	"github.com/0xniri/triage/internal/i18n"
 )
 
 // Style controls how the report is drawn.

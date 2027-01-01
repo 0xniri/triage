@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vam0laa/triage/internal/i18n"
+	"github.com/0xniri/triage/internal/i18n"
 )
 
 // Status is the outcome of a check. A higher value is worse (except Skip).
