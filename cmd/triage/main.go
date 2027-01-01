@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vam0laa/triage/internal/check"
-	"github.com/vam0laa/triage/internal/i18n"
-	"github.com/vam0laa/triage/internal/ui"
+	"github.com/0xniri/triage/internal/check"
+	"github.com/0xniri/triage/internal/i18n"
+	"github.com/0xniri/triage/internal/ui"
 )
 
 const version = "0.3.0"

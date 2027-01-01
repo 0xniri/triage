@@ -29,7 +29,7 @@ sudo install -m755 triage /usr/local/bin/
 **With Go:**
 
 ```bash
-go install github.com/vam0laa/triage/cmd/triage@latest
+go install github.com/0xniri/triage/cmd/triage@latest
 ```
 
 **From source:**

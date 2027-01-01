@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vam0laa/triage/internal/check"
+	"github.com/0xniri/triage/internal/check"
 )
 
 func TestVisibleLenIgnoresANSI(t *testing.T) {

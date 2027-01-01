@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/vam0laa/triage/internal/i18n"
+	"github.com/0xniri/triage/internal/i18n"
 )
 
 // parseMeminfo turns /proc/meminfo into a map of values in kB.
